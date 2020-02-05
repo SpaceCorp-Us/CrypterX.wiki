@@ -6,4 +6,3 @@ If you have issues just contact support.
 (spacecorp.us @ gmail.com)
 
 Be well,
-<br>~ SpaceCorp Development Team
